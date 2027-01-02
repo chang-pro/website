@@ -203,7 +203,7 @@ languageDetector({
 
 ## Validation & Error Handling
 
-- If you omit `fallbackLanguage`, `supportedLanguages` must include the default, `'en'`. For example, use `{ supportedLanguages: ['ja'], fallbackLanguage: 'ja' }` to support only Japanese.
+- `fallbackLanguage` (default `'en'`) must be in `supportedLanguages` (throws error during setup)
 - `lookupFromPathIndex` must be ≥ 0
 - Invalid configurations throw errors during middleware initialization
 - Failed detections silently use `fallbackLanguage`
